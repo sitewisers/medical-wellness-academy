@@ -1,4 +1,5 @@
 /index.html
+/guides/prp-vs-prf-training.html
 /academy.html
 /training.html
 /faqs.html
