@@ -172,3 +172,8 @@ h1,h2,h3,p{max-width:100%;overflow-wrap:break-word}
  .refresh-trust .wrap > div:first-child > div,
  .section-head:has(> .catalogue-cpd-badge) > div{width:100%;text-align:center;}
 }
+
+/* Course discovery links use readable copy within the existing responsive grid. */
+.course-discovery .outcome-grid article{min-width:0}
+.course-discovery .outcome-grid p{font-size:15px;line-height:1.7}
+.course-discovery .outcome-grid a{text-underline-offset:.2em}
